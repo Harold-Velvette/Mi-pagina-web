@@ -1,0 +1,51 @@
+body{
+    background: rgb(110, 22, 110);
+}
+section{
+    background:rgb(126, 59, 70);
+    border-radius: 16px;
+}
+#datosPer{
+    font-family: sans-serif;
+    background: rgb(124, 49, 124);
+}
+#perAcademico{
+    font-family: monospace;
+    background: rgb(190, 22, 22)
+}
+.Encabezado{
+    font-family: fantasy;
+    background: rgb(202, 205, 50);
+    border-radius: 14px;
+    border-style: solid;
+    border-color: rgb(16, 226, 226);
+    border-width: 3px;
+}
+#nombre{
+    color: rgb(15, 243, 15);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.alazar{
+    color: rgb(43, 70, 226);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#e{
+    color: rgb(0, 132, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#a{
+    color: green;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#c{
+    color: rgb(16, 55, 90);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#g{
+    color: aqua;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#b{
+    color: brown;
+    font-family: cursive;
+}

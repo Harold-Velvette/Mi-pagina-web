@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Perfil Personal</title>
+        <link rel="stylesheet" type="text/css" href="Harold902.css" />
+        <style type="text/css">
+
+            *{
+                padding: 0px;
+                margin: 0px;
+            }
+            #header{
+                text-align: center;
+                margin: auto;
+                width: 500px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            ul, ol {
+                list-style: none;
+            }
+            .nav li a {
+                background-color: black;
+                color: white;
+                text-decoration: none;
+                display: block;
+                padding: 10px;
+            }
+            .nav li a:hover {
+                background-color: gray;
+            }
+            .nav > li {
+                float: left;
+            }
+            .nav li ul {
+                display: none;
+                position: absolute;
+                min-width: 10;
+            }
+            .nav li:hover> ul {
+                display: block;
+            }
+            .nav li ul li {
+                position: relative;
+            }
+            .nav li ul li ul {
+                right: -85px;
+                top: 0;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div id="header">
+            <ul class="nav">
+                <li><a href="">inicio</a></li>
+                <li><a href="">servicio</a>
+                    <ul>
+                        <li><a href="">submenu1</a></li>
+                        <li><a href="">submenu2</a></li>
+                        <li><a href="">submenu3</a></li>
+                        <li><a href="">submenu4</a>
+                            <ul>
+                                <li><a href="">submenu1</a></li>
+                                <li><a href="">submenu2</a></li>
+                                <li><a href="">submenu3</a></li>
+                                <li><a href="">submenu4</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="">acerca de</a></li>
+                <li><a href="">contactanos</a></li>
+            </ul>
+        </div>
+            <section id="datosPer">
+                <h1 clas="Encabezado">datos personales</h1>
+                <p id="nombre">Harold Geonavanny Jimenez Vargas</p>
+                <p id="g">Edad:16</p>
+                <p id="b">Aficiones:la escritura y el procesos de animacion</p>
+            </section>
+            <section id= "perAcademico">
+            <h1 clas="Encabezado">Perfil academico</h1>
+            <p class="alazar">nombre del colegio:El paraiso de manuela Beltran</p>
+            <p id="e">Nivel del grado:noveno</p>
+            <p id="a">Materias favoritas: Biologia y Educacion fisica</p>
+            </section>
+            <section id="perLabo">
+                <h1 class="alazar">Perfil del puesto</h1>
+                <h1 class="alazar" >Perfil del puesto</h1>
+             <h1 id="c">Me destaco el las instalaciones de baterias, escritura de libros, edision de videos, jadineria y atendiendo gente</h1>
+            </section>
+        </body>
+</html>
